@@ -1,0 +1,6 @@
+{
+  "name": "Notes Fragrances",
+  "description": "An interactive, sensory eCommerce experience for Notes premium fragrances and the Senza Smart Diffuser, featuring real-time scent composition and diffusion scheduling simulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;1,300&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Space+Mono:wght@500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000666;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1a237e;
+  --color-on-primary-container: #8690ee;
+  --color-secondary: #5c4dbe;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #9789fd;
+  --color-on-secondary-container: #2d148e;
+  --color-on-surface: #131b2e;
+  --color-on-surface-variant: #454652;
+  --color-inverse-surface: #283044;
+  --color-inverse-on-surface: #eef0ff;
+  
+  --color-surface: #faf8ff;
+  --color-background: #faf8ff;
+  --color-surface-dim: #d2d9f4;
+  --color-surface-bright: #faf8ff;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f3ff;
+  --color-surface-container: #eaedff;
+  --color-surface-container-high: #e2e7ff;
+  --color-surface-container-highest: #dae2fd;
+  --color-surface-variant: #dae2fd;
+  
+  --color-inverse-primary: #bdc2ff;
+  --color-primary-fixed: #e0e0ff;
+  --color-primary-fixed-dim: #bdc2ff;
+  --color-on-primary-fixed: #000767;
+  --color-on-primary-fixed-variant: #343d96;
+  
+  --color-secondary-fixed: #e5deff;
+  --color-secondary-fixed-dim: #c7bfff;
+  --color-on-secondary-fixed: #180065;
+  --color-on-secondary-fixed-variant: #4433a4;
+  
+  --color-tertiary: #1a1b1c;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #2f3030;
+  --color-on-tertiary-container: #979898;
+  
+  --color-outline: #767683;
+  --color-outline-variant: #c6c5d4;
+  --color-error: #ba1a1a;
+  
+  --font-serif: "Playfair Display", Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", monospace;
+  --font-signature: "Epilogue", sans-serif;
+}
+
+@layer utilities {
+  .glass-nav {
+    background: rgba(250, 248, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(198, 197, 212, 0.35);
+  }
+
+  .ambient-glow {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, rgba(0, 6, 102, 0.07) 0%, transparent 70%);
+    z-index: -1;
+    border-radius: 50%;
+  }
+
+  .staff-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #c6c5d4 25%, #c6c5d4 75%, transparent);
+    width: 100%;
+    position: relative;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #faf8ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #c6c5d4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #767683;
+}
+
+/* Scent Mist keyframe particles */
+@keyframes driftUp {
+  0% {
+    transform: translateY(0) scale(1) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateY(-80px) scale(1.6) translateX(15px);
+    filter: blur(4px);
+  }
+  90% {
+    opacity: 0.12;
+  }
+  100% {
+    transform: translateY(-160px) scale(2.2) translateX(-10px);
+    opacity: 0;
+    filter: blur(10px);
+  }
+}
+
+.mist-particle {
+  animation: driftUp 3.2s infinite ease-out;
+}
